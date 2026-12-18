@@ -1,0 +1,7 @@
+#ifndef SSD_CONFIG_H
+#define SSD_CONFIG_H
+
+#define SEVEN_SEG_PORT DIO_PORTA
+
+
+#endif // !SSD_INTERFACE_H
